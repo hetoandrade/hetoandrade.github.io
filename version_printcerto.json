@@ -1,11 +1,11 @@
 {
-  "version": "1.11.1603",
-  "dataPublicacao": "2026-11-16T17:52:58-03:00",
-  "urlPacoteAtualizacao": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.11.1603/PrintCerto_Update.zip",
-  "sha256PacoteAtualizacao": "182e81c7b18e27b2616349259296a7c601ba334751854d5fea60f38f0dda9836",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.11.1603/PrintCerto_Setup_v1.11.1603.exe",
-  "sha256Instalador": "a698c042de7d7407bb8056115450a1b7aec583e97ddbf553ddc2c8f23adaec63",
-  "url": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.11.1603/PrintCerto_Update.zip",
-  "sha256": "182e81c7b18e27b2616349259296a7c601ba334751854d5fea60f38f0dda9836",
-  "changelog": "Corrige a colagem de imagens no suporte e padroniza a dica de cópia em qualidade fixa."
+  "version": "1.12.0401",
+  "dataPublicacao": "2026-12-04T17:26:41-03:00",
+  "urlPacoteAtualizacao": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.12.0401/PrintCerto_Update.zip",
+  "sha256PacoteAtualizacao": "a19510683ab3b2a2edad1f86d875543e3cb9013c25f95f363683fbe89acd7797",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.12.0401/PrintCerto_Setup_v1.12.0401.exe",
+  "sha256Instalador": "2903d763184e4ca16db7494f9bc5febf46e9b7663b4a22863ebc6ca6a86eb088",
+  "url": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.12.0401/PrintCerto_Update.zip",
+  "sha256": "a19510683ab3b2a2edad1f86d875543e3cb9013c25f95f363683fbe89acd7797",
+  "changelog": "Salva a captura no Histórico antes de enviar e gera links pelo PrintCerto Nuvem da Hetoandrade."
 }

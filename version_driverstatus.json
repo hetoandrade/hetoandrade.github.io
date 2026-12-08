@@ -1,11 +1,11 @@
 {
-  "version": "1.11.1804",
-  "dataPublicacao": "2026-11-18T18:03:09",
-  "urlPacoteAtualizacao": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.11.1804/DriverStatus_Update.zip",
-  "sha256PacoteAtualizacao": "ba5827b93bcb28eacab6e8d73e19f3b563632c779221c2f2c4459800ac216f5a",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.11.1804/DriverStatus_Setup_v1.11.1804.exe",
-  "sha256Instalador": "bdce3bd8730e46c030b57f00061a0b870070d17799565e12510dd1ccc7c01cb0",
-  "url": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.11.1804/DriverStatus_Update.zip",
-  "sha256": "ba5827b93bcb28eacab6e8d73e19f3b563632c779221c2f2c4459800ac216f5a",
-  "changelog": "Acompanha a desinstalação enquanto a atividade puder ser identificada, avisa quando a remoção ficar inconclusiva e reserva a faixa vermelha para falhas."
+  "version": "1.12.0802",
+  "dataPublicacao": "2026-12-08T11:35:50",
+  "urlPacoteAtualizacao": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.12.0802/DriverStatus_Update.zip",
+  "sha256PacoteAtualizacao": "41a094a299b0f469fe089bdf914946388b033f9f227ea6b17f2e4acbe90b18d1",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.12.0802/DriverStatus_Setup_v1.12.0802.exe",
+  "sha256Instalador": "a17106072f5484e1a07b737cd841126cf1912c7e600624669b6251a9759a12d6",
+  "url": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.12.0802/DriverStatus_Update.zip",
+  "sha256": "41a094a299b0f469fe089bdf914946388b033f9f227ea6b17f2e4acbe90b18d1",
+  "changelog": "Adiciona o filtro Aplicativos corrompidos e permite remover pela lixeira, com cópia e confirmação, os cadastros de instalações ausentes."
 }

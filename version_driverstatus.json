@@ -1,11 +1,11 @@
 {
-  "version": "1.12.0802",
-  "dataPublicacao": "2026-12-08T11:35:50",
-  "urlPacoteAtualizacao": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.12.0802/DriverStatus_Update.zip",
-  "sha256PacoteAtualizacao": "41a094a299b0f469fe089bdf914946388b033f9f227ea6b17f2e4acbe90b18d1",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.12.0802/DriverStatus_Setup_v1.12.0802.exe",
-  "sha256Instalador": "a17106072f5484e1a07b737cd841126cf1912c7e600624669b6251a9759a12d6",
-  "url": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.12.0802/DriverStatus_Update.zip",
-  "sha256": "41a094a299b0f469fe089bdf914946388b033f9f227ea6b17f2e4acbe90b18d1",
-  "changelog": "Adiciona o filtro Aplicativos corrompidos e permite remover pela lixeira, com cópia e confirmação, os cadastros de instalações ausentes."
+  "version": "1.12.0805",
+  "dataPublicacao": "2026-12-08T15:41:41",
+  "urlPacoteAtualizacao": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.12.0805/DriverStatus_Update.zip",
+  "sha256PacoteAtualizacao": "0a8fdbf479ffe4a23cf5f0cf9bad292600fcc50e321359480022f696990959cd",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.12.0805/DriverStatus_Setup_v1.12.0805.exe",
+  "sha256Instalador": "64ead7a3059bdae9daf07b825ea9e0e5274e91f502de813d61e412771d4c9872",
+  "url": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/driverstatus-v1.12.0805/DriverStatus_Update.zip",
+  "sha256": "0a8fdbf479ffe4a23cf5f0cf9bad292600fcc50e321359480022f696990959cd",
+  "changelog": "Permite excluir serviços desativados do Windows e remover do monitoramento, após confirmação, os serviços não encontrados. Adiciona o filtro Não encontrado e coloca a opção Nenhum no início dos cinco menus de filtro."
 }

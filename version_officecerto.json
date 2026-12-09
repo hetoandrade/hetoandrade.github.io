@@ -1,7 +1,7 @@
 {
-  "version": "1.12.0901",
-  "dataPublicacao": "2026-12-09T15:08:05.3773178Z",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/officecerto-v1.12.0901/OfficeCerto_Setup_v1.12.0901.exe",
-  "sha256Instalador": "9ADFD134510F1AE2D35DCABC1413C84115095005388CA67A43CF6824A8D23A4D",
-  "changelog": "Corrige a pré-verificação do CC, a conferência das dependências e a passagem de argumentos ao instalador seletivo."
+  "version": "1.12.0902",
+  "dataPublicacao": "2026-12-09T17:14:07.3650271Z",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/officecerto-v1.12.0902/OfficeCerto_Setup_v1.12.0902.exe",
+  "sha256Instalador": "FE9CED7614C9DB654170CB149EF00A668955C60751591FD111C44637F12BF7AA",
+  "changelog": "Em Notas, identifica na própria linha o rascunho que não pôde ser recuperado, preserva seus dados e recria a cópia ausente de uma nota aberta."
 }

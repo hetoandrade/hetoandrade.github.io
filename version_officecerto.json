@@ -1,7 +1,7 @@
 {
-  "version": "1.12.0902",
-  "dataPublicacao": "2026-12-09T18:50:02.1947650Z",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/officecerto-v1.12.0902/OfficeCerto_Setup_v1.12.0902.exe",
-  "sha256Instalador": "FE9CED7614C9DB654170CB149EF00A668955C60751591FD111C44637F12BF7AA",
-  "changelog": "Em Notas, identifica na própria linha o rascunho que não pôde ser recuperado, preserva seus dados e recria a cópia ausente de uma nota aberta."
+  "version": "1.12.1301",
+  "dataPublicacao": "2026-12-14T00:11:58.0782339Z",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/officecerto-v1.12.1301/OfficeCerto_Setup_v1.12.1301.exe",
+  "sha256Instalador": "A7C4B2EED9BF227D1A753A44E1ECC613A51558A31F352FF21B5EF55686E0C069",
+  "changelog": "Permite colar e editar caminhos no seletor de pastas e mantém a lista disponível para corrigir caminhos inválidos."
 }

@@ -1,7 +1,7 @@
 {
-  "version": "1.12.1301",
-  "dataPublicacao": "2026-12-14T00:11:58.0782339Z",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/officecerto-v1.12.1301/OfficeCerto_Setup_v1.12.1301.exe",
-  "sha256Instalador": "A7C4B2EED9BF227D1A753A44E1ECC613A51558A31F352FF21B5EF55686E0C069",
-  "changelog": "Permite colar e editar caminhos no seletor de pastas e mantém a lista disponível para corrigir caminhos inválidos."
+  "version": "1.12.1701",
+  "dataPublicacao": "2026-12-17T14:53:49.5343002Z",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/officecerto-v1.12.1701/OfficeCerto_Setup_v1.12.1701.exe",
+  "sha256Instalador": "2BC6FC89A2034FDF2E07BB7BD0462D676195234073A9F9D018D76A91E24FD57A",
+  "changelog": "Reabre as abas fixadas nas cinco funções e sincroniza o filtro Ao iniciar com os favoritos."
 }

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src https://github.com/hetoandrade/hetoandrade.github.io/releases/download/ https://release-assets.githubusercontent.com; form-action 'none'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com/beacon.min.js https://tracker.metricool.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.paypalobjects.com https://tracker.metricool.com; connect-src 'self' https://hetoandrade.com.br https://hub.hetoandrade.com.br https://api.github.com https://cloudflareinsights.com https://tracker.metricool.com; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; frame-src https://github.com/hetoandrade/hetoandrade.github.io/releases/download/ https://release-assets.githubusercontent.com; form-action 'none'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com/beacon.min.js https://tracker.metricool.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data: blob: https://www.paypalobjects.com https://tracker.metricool.com; connect-src 'self' https://hetoandrade.com.br https://bingocerto.hetoandrade.com.br/version.json https://hub.hetoandrade.com.br https://api.github.com https://cloudflareinsights.com https://tracker.metricool.com; upgrade-insecure-requests">
 <meta name="referrer" content="no-referrer">
 
 <!-- SEO -->
@@ -542,7 +542,7 @@ loadScript(function () {
               &#127760; Versão web
             </a>
             <h3>BingoCerto</h3>
-            <span class="app-tag released" id="card-bingocerto-tag">Somente online</span>
+            <span class="app-tag released" id="card-bingocerto-tag" data-bingocerto-versao="Online">Somente online</span>
           </div>
         </div>
         <p>Crie uma sala de bingo e envie o link ao grupo. Cada pessoa joga com suas próprias cartelas e acompanha o sorteio pelo navegador.</p>
@@ -1226,7 +1226,7 @@ loadScript(function () {
         <div class="hero-badge available bingocerto">
           <img src="/Imagems/bingocerto.png" alt="" class="badge-icon">
           <span class="dot"></span>
-          <span>Versão web disponível</span>
+          <span data-bingocerto-versao="Versão web">Versão web disponível</span>
         </div>
         <h1>BingoCerto<br><span class="gradient-bingocerto">Bingo com a turma.</span></h1>
         <p>Reúna amigos e família em uma sala online. Envie o link, escolha as regras e comece o sorteio. Cada pessoa acompanha a partida no celular ou no computador.</p>
@@ -1318,7 +1318,7 @@ loadScript(function () {
               <div class="hero-badge available bingocerto" style="margin-bottom:0;">
                 <img src="/Imagems/bingocerto.png" alt="" class="badge-icon">
                 <span class="dot"></span>
-                <span>Versão web disponível</span>
+                <span data-bingocerto-versao="Versão web">Versão web disponível</span>
               </div>
             </div>
           </div>
@@ -2281,6 +2281,32 @@ loadScript(function () {
   </button></h-botao-web>
 </div>
 
+<script>
+window.addEventListener('pageshow', async function atualizarVersaoBingoCerto() {
+  const campos = document.querySelectorAll('[data-bingocerto-versao]');
+  const controle = new AbortController();
+  const limite = setTimeout(() => controle.abort(), 5000);
+  try {
+    const resposta = await fetch('https://bingocerto.hetoandrade.com.br/version.json', {
+      cache: 'no-store', credentials: 'omit', redirect: 'error', signal: controle.signal
+    });
+    if (!resposta.ok) throw new Error();
+    const { version } = await resposta.json();
+    if (typeof version !== 'string' || !/^\d+\.(?:[1-9]|1[0-2])\.(?:0[1-9]|[12]\d|3[01])(?:0[1-9]|[1-9]\d)$/.test(version)) {
+      throw new Error();
+    }
+    campos.forEach(campo => {
+      campo.textContent = campo.dataset.bingocertoVersao + ' · v' + version;
+    });
+  } catch {
+    campos.forEach(campo => {
+      campo.textContent = campo.dataset.bingocertoVersao === 'Online' ? 'Somente online' : 'Versão web disponível';
+    });
+  } finally {
+    clearTimeout(limite);
+  }
+});
+</script>
 <script src="/manifest-source.js"></script>
 <script src="/components/h-formatador.js"></script>
 <script src="/recent-updates.js"></script>

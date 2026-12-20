@@ -2,12 +2,13 @@
   'use strict';
 
   var routes = {
-    "home": { "path": "/", "title": "Hetoandrade Apps — Site oficial de aplicativos gratuitos", "description": "Site oficial da Hetoandrade Apps. Conheça aplicativos gratuitos como NoteZap, PrintCerto, CopieECole, VozDigitada, DriverStatus, TelaDesk, AjusteHD e OfficeCerto." },
+    "home": { "path": "/", "title": "Hetoandrade Apps — Site oficial de aplicativos gratuitos", "description": "Site oficial da Hetoandrade Apps. Conheça aplicativos gratuitos como NoteZap, PrintCerto, CopieECole, VozDigitada, DriverStatus, OfficeCerto, BingoCerto, TelaDesk e AjusteHD." },
     "notezap": { "path": "/notezap/", "nav": "nav-notezap", "title": "NoteZap — Anotações no Windows e na Web | Hetoandrade Apps", "description": "Organize suas anotações por assunto com o NoteZap. Acesse pela Web ou baixe para Windows, com textos, códigos, imagens e arquivos na mesma conta." },
     "printcerto": { "path": "/printcerto/", "nav": "nav-printcerto", "title": "PrintCerto — Captura e edição de imagens | Hetoandrade Apps", "description": "Aplicativo gratuito para capturar áreas da tela, fazer anotações e copiar ou salvar imagens em PNG." },
     "copieecole": { "path": "/copieecole/", "nav": "nav-copieecole", "title": "CopieECole — Compartilhe entre dispositivos | Hetoandrade Apps", "description": "Compartilhamento temporário de textos, links, fotos e arquivos entre dispositivos, sem cadastro." },
     "vozdigitada": { "path": "/vozdigitada/", "nav": "nav-voz", "title": "VozDigitada — Digite com sua voz | Hetoandrade Apps", "description": "Aplicativo gratuito que captura sua voz e digita automaticamente em qualquer programa." },
     "driverstatus": { "path": "/driverstatus/", "nav": "nav-driver", "title": "DriverStatus — Diagnóstico de drivers | Hetoandrade Apps", "description": "Diagnostica drivers do PC, identifica problemas, integra Windows Update, backup de drivers e assistência por IA." },
+    "bingocerto": { "path": "/bingocerto/", "nav": "nav-bingocerto", "title": "BingoCerto — Bingo online | Hetoandrade Apps", "description": "Crie uma sala de bingo, convide o grupo por link e acompanhe o sorteio pelo navegador, sem instalação." },
     "teladesk": { "path": "/teladesk/", "nav": "nav-teladesk", "title": "TelaDesk — Acesso remoto | Hetoandrade Apps", "description": "Acesso remoto gratuito com conexão por código, convites temporários, permissões explícitas e transferência de arquivos." },
     "officecerto": { "path": "/officecerto/", "nav": "nav-officecerto", "title": "OfficeCerto — Documentos, planilhas e PDFs | Hetoandrade Apps", "description": "Trabalhe com documentos, planilhas e PDFs no computador com o OfficeCerto." },
     "ajustehd": { "path": "/ajustehd/", "nav": "nav-ajustehd", "title": "AjusteHD — Gerenciador de partições | Hetoandrade Apps", "description": "Gerenciador gratuito para visualizar, redimensionar, criar e remover partições com revisão antes de aplicar." },

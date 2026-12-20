@@ -8,7 +8,7 @@
 
 <!-- SEO -->
 <title>Hetoandrade Apps — Site oficial de aplicativos gratuitos</title>
-<meta name="description" content="Site oficial da Hetoandrade Apps. Conhe&#231;a aplicativos gratuitos como NoteZap, PrintCerto, CopieECole, VozDigitada, DriverStatus, TelaDesk, AjusteHD e OfficeCerto.">
+<meta name="description" content="Site oficial da Hetoandrade Apps. Conhe&#231;a aplicativos gratuitos como NoteZap, PrintCerto, CopieECole, VozDigitada, DriverStatus, OfficeCerto, BingoCerto, TelaDesk e AjusteHD.">
 <meta name="keywords" content="NoteZap, PrintCerto, captura de tela, print screen, anotar captura, salvar PNG, CopieECole, site CopieECole, copiar entre dispositivos, compartilhar arquivos entre dispositivos, compartilhar textos, navegador, voz digitada, VozDigitada, digitar com a voz, reconhecimento de voz, voz para texto, speech to text, ditado por voz, DriverStatus, driver status, diagnóstico drivers, atualizar drivers, drivers windows, backup drivers, windows update drivers, TelaDesk, acesso remoto, alternativa ao AnyDesk, AjusteHD, gerenciador de partições, OfficeCerto, editor de documentos, planilhas, leitor PDF, comunicação entre dispositivos, Hetoandrade, software gratuito, aplicativo gratuito windows, download grátis, Windows 10, Windows 11, enter automatico, comando de voz, microfone sempre ligado">
 <meta name="author" content="Hetoandrade Apps">
 <meta name="robots" content="index, follow">
@@ -17,7 +17,7 @@
 <!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="Hetoandrade Apps — Site oficial de aplicativos gratuitos">
-<meta property="og:description" content="Site oficial da Hetoandrade Apps. Conhe&#231;a aplicativos gratuitos como NoteZap, PrintCerto, CopieECole, VozDigitada, DriverStatus, TelaDesk, AjusteHD e OfficeCerto.">
+<meta property="og:description" content="Site oficial da Hetoandrade Apps. Conhe&#231;a aplicativos gratuitos como NoteZap, PrintCerto, CopieECole, VozDigitada, DriverStatus, OfficeCerto, BingoCerto, TelaDesk e AjusteHD.">
 <meta property="og:url" content="https://hetoandrade.com.br/">
 <meta property="og:site_name" content="Hetoandrade Apps">
 <meta property="og:locale" content="pt_BR">
@@ -28,7 +28,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hetoandrade Apps — Site oficial de aplicativos gratuitos">
-<meta name="twitter:description" content="Site oficial da Hetoandrade Apps. Conhe&#231;a aplicativos gratuitos como NoteZap, PrintCerto, CopieECole, VozDigitada, DriverStatus, TelaDesk, AjusteHD e OfficeCerto.">
+<meta name="twitter:description" content="Site oficial da Hetoandrade Apps. Conhe&#231;a aplicativos gratuitos como NoteZap, PrintCerto, CopieECole, VozDigitada, DriverStatus, OfficeCerto, BingoCerto, TelaDesk e AjusteHD.">
 <meta name="twitter:image" content="https://hetoandrade.com.br/img/og-site.png">
 
 <!-- Schema.org JSON-LD -->
@@ -323,6 +323,11 @@ loadScript(function () {
       <span class="badge soon" id="nav-officecerto-badge">Verificando</span>
     </a>
 
+    <a class="nav-item" href="/bingocerto/" id="nav-bingocerto">
+      <img src="/Imagems/bingocerto.png" alt="" class="nav-icon-img">
+      BingoCerto
+    </a>
+
     <a class="nav-item" href="/teladesk/" id="nav-teladesk">
       <img src="/Imagems/teladesk.png" alt="" class="nav-icon-img">
       TelaDesk
@@ -528,6 +533,26 @@ loadScript(function () {
         <div class="app-card-arrow">&#8594;</div>
       </div>
 
+      <!-- BingoCerto Card -->
+      <div class="app-card has-direct-link" role="link" tabindex="0" onclick="showPage('bingocerto')" onkeydown="if (event.target === this && (event.key === 'Enter' || event.key === ' ')) { event.preventDefault(); showPage('bingocerto'); }">
+        <div class="app-card-header">
+          <div class="app-icon bingocerto"><img src="/Imagems/bingocerto.png" alt="BingoCerto"></div>
+          <div class="app-card-title">
+            <a class="card-direct-link bingocerto" href="https://bingocerto.hetoandrade.com.br/" target="_blank" rel="noopener noreferrer" aria-label="Acessar a versão web do BingoCerto em uma nova aba" onclick="event.stopPropagation();">
+              &#127760; Versão web
+            </a>
+            <h3>BingoCerto</h3>
+            <span class="app-tag released" id="card-bingocerto-tag">Somente online</span>
+          </div>
+        </div>
+        <p>Crie uma sala de bingo e envie o link ao grupo. Cada pessoa joga com suas próprias cartelas e acompanha o sorteio pelo navegador.</p>
+        <div class="app-card-footer">
+          <span>🎱 Bingo</span>
+          <span>📱 Celular e computador</span>
+        </div>
+        <div class="app-card-arrow" aria-hidden="true">&#8594;</div>
+      </div>
+
       <!-- TelaDesk Card -->
       <div class="app-card" onclick="showPage('teladesk')">
         <div class="app-card-header">
@@ -572,24 +597,6 @@ loadScript(function () {
           <span id="card-ajustehd-status">&#8987; Verificando download</span>
         </div>
         <div class="app-card-arrow">&#8594;</div>
-      </div>
-
-      <!-- Em Breve Card -->
-      <div class="app-card coming-soon" aria-disabled="true">
-        <div class="app-card-header">
-          <div class="app-icon soon">&#128295;</div>
-          <div class="app-card-title">
-            <h3>Em breve...</h3>
-            <span class="app-tag soon">Desenvolvimento</span>
-          </div>
-        </div>
-        <p>
-          Novo aplicativo em desenvolvimento.
-          Fique atento para novidades!
-        </p>
-        <div class="app-card-footer">
-          <span>&#128640; Em breve</span>
-        </div>
       </div>
     </div>
 
@@ -1209,6 +1216,125 @@ loadScript(function () {
 
   </div>
 
+
+  <!-- BingoCerto -->
+  <div id="page-bingocerto" class="page">
+    <a href="/" class="btn-back">&#8592; Voltar aos aplicativos</a>
+
+    <div class="painel">
+      <section class="hero">
+        <div class="hero-badge available bingocerto">
+          <img src="/Imagems/bingocerto.png" alt="" class="badge-icon">
+          <span class="dot"></span>
+          <span>Versão web disponível</span>
+        </div>
+        <h1>BingoCerto<br><span class="gradient-bingocerto">Bingo com a turma.</span></h1>
+        <p>Reúna amigos e família em uma sala online. Envie o link, escolha as regras e comece o sorteio. Cada pessoa acompanha a partida no celular ou no computador.</p>
+        <div class="hero-actions">
+          <a href="https://bingocerto.hetoandrade.com.br/" target="_blank" rel="noopener noreferrer" class="btn-primary bingocerto" aria-label="Acessar a versão web do BingoCerto em uma nova aba"><span>&#127760;</span> Acessar versão web</a>
+        </div>
+        <div class="hero-meta">
+          <span>🌐 Somente online</span>
+          <span>📱 Sem instalação</span>
+        </div>
+      </section>
+    </div>
+
+    <section class="section" id="bingocerto-screenshots">
+      <div class="section-title">Conheça o BingoCerto</div>
+      <div class="screenshots-grid product-previews">
+        <div class="screenshot-card" role="button" tabindex="0" aria-label="Ampliar prévia do painel do sorteio no celular" onclick="openLightbox('/Prints/BingoCerto/adm-celular.png', 'bingocerto')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
+          <img src="/Prints/BingoCerto/adm-celular.png" alt="Administrador no celular com o botão Sortear número e o painel de 75 bolas" loading="lazy" width="780" height="1256">
+          <div class="screenshot-label"><strong>Prévia ilustrativa</strong> — painel do sorteio</div>
+        </div>
+        <div class="screenshot-card" role="button" tabindex="0" aria-label="Ampliar prévia da cartela do participante no celular" onclick="openLightbox('/Prints/BingoCerto/participante-celular.png', 'bingocerto')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
+          <img src="/Prints/BingoCerto/participante-celular.png" alt="Cartela no celular com o número 36 marcado automaticamente" loading="lazy" width="780" height="1256">
+          <div class="screenshot-label"><strong>Prévia ilustrativa</strong> — cartela do participante</div>
+        </div>
+        <div class="screenshot-card screenshot-wide" role="button" tabindex="0" aria-label="Ampliar prévia do painel do administrador no computador" onclick="openLightbox('/Prints/BingoCerto/adm-computador.png', 'bingocerto')" onkeydown="if(event.key === 'Enter' || event.key === ' ') { event.preventDefault(); this.click(); }">
+          <img src="/Prints/BingoCerto/adm-computador.png" alt="Classificação no computador com uma, duas e três taças para quem está perto de completar a cartela" loading="lazy" width="2180" height="1808">
+          <div class="screenshot-label"><strong>Prévia ilustrativa</strong> — painel do administrador no computador</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Como jogar</div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon green">🔗</div>
+          <h3>Convite por link</h3>
+          <p>Compartilhe o link da sala. Quem recebe só precisa informar o nome para entrar.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon orange">🎟️</div>
+          <h3>Cartelas digitais</h3>
+          <p>Escolha quantas cartelas cada pessoa recebe. As cartelas são diferentes para cada participante.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon cyan">🎱</div>
+          <h3>Sorteio ao vivo</h3>
+          <p>Acompanhe a bola da vez e consulte os números que já saíram na rodada.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon purple">🏆</div>
+          <h3>Hora do bingo</h3>
+          <p>Permita o empate ou escolha a regra de quem gritar “Bingo!” primeiro.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Perguntas frequentes</div>
+      <div class="faq-container">
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="bingo-resposta-1" onclick="toggleFaq(this); this.setAttribute('aria-expanded', this.parentElement.classList.contains('active'))">
+            <span>Preciso instalar algum programa?</span><span class="faq-arrow" aria-hidden="true">▼</span>
+          </button>
+          <div class="faq-answer" id="bingo-resposta-1"><p>Não. Abra o BingoCerto no navegador e mantenha a conexão com a internet durante a partida.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="bingo-resposta-2" onclick="toggleFaq(this); this.setAttribute('aria-expanded', this.parentElement.classList.contains('active'))">
+            <span>Como entro em uma sala?</span><span class="faq-arrow" aria-hidden="true">▼</span>
+          </button>
+          <div class="faq-answer" id="bingo-resposta-2"><p>Abra o link enviado por quem organizou a partida e informe seu nome.</p></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-question" aria-expanded="false" aria-controls="bingo-resposta-3" onclick="toggleFaq(this); this.setAttribute('aria-expanded', this.parentElement.classList.contains('active'))">
+            <span>Como completo a cartela?</span><span class="faq-arrow" aria-hidden="true">▼</span>
+          </button>
+          <div class="faq-answer" id="bingo-resposta-3"><p>Na modalidade cartela cheia, marque os 24 números da cartela. O centro é livre.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="bingocerto-acesso">
+      <div class="section-title">Acesso</div>
+      <div class="download-card bingocerto-theme">
+        <div class="download-row">
+          <div class="download-info">
+            <h3>BingoCerto no navegador</h3>
+            <div class="download-meta">
+              <div class="hero-badge available bingocerto" style="margin-bottom:0;">
+                <img src="/Imagems/bingocerto.png" alt="" class="badge-icon">
+                <span class="dot"></span>
+                <span>Versão web disponível</span>
+              </div>
+            </div>
+          </div>
+          <div class="download-buttons">
+            <a href="https://bingocerto.hetoandrade.com.br/" target="_blank" rel="noopener noreferrer" class="btn-primary bingocerto btn-download" aria-label="Acessar a versão web do BingoCerto em uma nova aba"><span>&#127760;</span> Acessar versão web</a>
+          </div>
+        </div>
+        <div class="version-info">
+          <div class="version-tag"><span class="label">Requisitos</span> Navegador e conexão com a internet</div>
+          <div class="version-tag"><span class="label">Instalação</span> Não é necessária</div>
+        </div>
+      </div>
+    </section>
+
+    <a href="/" class="btn-back btn-back-bottom">&#8592; Voltar aos aplicativos</a>
+  </div>
 
   <!-- ═══════════════ TELADESK ═══════════════ -->
   <div id="page-teladesk" class="page">
@@ -2173,6 +2299,11 @@ function atualizarDataPublicacao(key, value) {
 // ─── Lightbox ───
 var lightboxGroups = {
   officecerto: ['/Prints/OfficeCerto/01-inicio-ilustrativo.png?v=0afd01b6a293', '/Prints/OfficeCerto/05-imagens-ilustrativo.png?v=13e86add0c09', '/Prints/OfficeCerto/04-pdf-ilustrativo.png?v=022af503e088', '/Prints/OfficeCerto/02-write-ilustrativo.png?v=396a29dd25db', '/Prints/OfficeCerto/03-calc-ilustrativo.png?v=b7715d8bc62c'],
+  bingocerto: [
+    '/Prints/BingoCerto/adm-celular.png',
+    '/Prints/BingoCerto/participante-celular.png',
+    '/Prints/BingoCerto/adm-computador.png'
+  ],
   notezap: [
     '/Prints/NoteZap/entrada-ilustrativa.png',
     '/Prints/NoteZap/anotacoes-ilustrativas.png'

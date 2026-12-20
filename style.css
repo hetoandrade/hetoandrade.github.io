@@ -1469,10 +1469,12 @@ body::before { display: none; }
   box-shadow: 0 8px 18px rgba(var(--copieecole-green-dark-rgb), .28);
 }
 
+.card-direct-link.bingocerto,
 .card-direct-link.notezap {
   background: var(--notezap-gradient);
 }
 
+.card-direct-link.bingocerto:hover,
 .card-direct-link.notezap:hover {
   box-shadow: 0 8px 18px rgba(var(--notezap-dark-rgb), .28);
 }
@@ -1499,6 +1501,28 @@ body::before { display: none; }
   box-shadow: 0 2px 8px rgba(var(--copieecole-green-dark-rgb), .18);
 }
 
+.app-icon.bingocerto {
+  background: #d7f8f2;
+  border: 2px solid #88d9c9;
+  box-shadow: 0 2px 8px rgba(0, 95, 77, .18);
+}
+
+#page-bingocerto .hero h1 .gradient-bingocerto {
+  background: linear-gradient(105deg, #005c54, #008975);
+  background-clip: text;
+  color: transparent;
+}
+
+#page-bingocerto .faq-question {
+  width: 100%;
+  border: 0;
+  background-color: transparent;
+  font-family: inherit;
+  text-align: left;
+}
+
+#page-bingocerto .faq-question:hover { background: var(--h-azul-hover); }
+
 .app-icon.notezap {
   background:
     linear-gradient(
@@ -1521,6 +1545,7 @@ body::before { display: none; }
 
 .app-icon.ajustehd,
 .app-icon.copieecole,
+.app-icon.bingocerto,
 .app-icon.notezap,
 .app-icon.printcerto {
   width: 80px;
@@ -1530,6 +1555,7 @@ body::before { display: none; }
 
 .app-icon.ajustehd img,
 .app-icon.copieecole img,
+.app-icon.bingocerto img,
 .app-icon.notezap img,
 .app-icon.printcerto img {
   width: 60px;
@@ -1704,13 +1730,18 @@ body::before { display: none; }
   color: var(--copieecole-green-dark);
 }
 
+#page-bingocerto .painel,
 #page-notezap .painel {
   box-shadow: inset 5px 0 0 var(--notezap-dark), 0 8px 28px rgba(0, 95, 77, .12);
 }
 
+#page-bingocerto .hero h1,
 #page-notezap .hero h1,
+#page-bingocerto .section-title,
 #page-notezap .section-title,
+#page-bingocerto .faq-arrow,
 #page-notezap .faq-arrow,
+#page-bingocerto .product-previews .screenshot-label strong,
 #page-notezap .product-previews .screenshot-label strong {
   color: var(--notezap-dark);
 }
@@ -1722,6 +1753,7 @@ body::before { display: none; }
   background-clip: text;
 }
 
+#page-bingocerto .hero-badge.bingocerto,
 #page-notezap .hero-badge.notezap,
 #page-notezap .availability-note {
   background: var(--notezap-surface);
@@ -1729,10 +1761,14 @@ body::before { display: none; }
   color: var(--notezap-dark);
 }
 
+#page-bingocerto .hero-badge.bingocerto .dot,
 #page-notezap .hero-badge.notezap .dot { background: var(--notezap-green); }
 
+#page-bingocerto .btn-primary.bingocerto,
 #page-notezap .btn-primary.notezap,
+#page-bingocerto .feature-card::before,
 #page-notezap .feature-card::before,
+#page-bingocerto .download-card.bingocerto-theme::before,
 #page-notezap .download-card.notezap-theme::before {
   background: var(--notezap-gradient);
 }
@@ -1743,11 +1779,13 @@ body::before { display: none; }
   color: var(--notezap-dark);
 }
 
+#page-bingocerto .btn-back,
 #page-notezap .btn-back {
   color: var(--notezap-dark);
   border-color: rgba(0, 95, 77, .22);
 }
 
+#page-bingocerto .btn-back:hover,
 #page-notezap .btn-back:hover,
 #page-notezap .btn-secondary.notezap-download:hover {
   background: var(--notezap-surface);
@@ -1761,14 +1799,19 @@ body::before { display: none; }
   pointer-events: none;
 }
 
+#page-bingocerto .screenshot-card:hover,
 #page-notezap .screenshot-card:hover,
+#page-bingocerto .feature-card:hover,
 #page-notezap .feature-card:hover,
+#page-bingocerto .faq-item:hover,
 #page-notezap .faq-item:hover,
+#page-bingocerto .faq-item.active,
 #page-notezap .faq-item.active {
   border-color: var(--notezap-green);
   box-shadow: 0 10px 30px rgba(0, 95, 77, .16);
 }
 
+#page-bingocerto .download-card.bingocerto-theme,
 #page-notezap .download-card.notezap-theme {
   background: #f8fafd;
   border-color: var(--notezap-green);
@@ -1776,6 +1819,7 @@ body::before { display: none; }
 
 #notezap-status { margin: 20px 0 0; color: var(--erp-txt-muted); overflow-wrap: anywhere; }
 
+#page-bingocerto .screenshot-card:focus-visible,
 #page-notezap .screenshot-card:focus-visible { outline: 3px solid var(--notezap-green); outline-offset: 3px; }
 
 .availability-note {
@@ -1862,6 +1906,7 @@ body::before { display: none; }
   }
 
   #page-copieecole .hero-actions > a,
+  #page-bingocerto .hero-actions > a,
   #page-notezap .hero-actions > a,
   #page-printcerto .hero-actions > a {
     flex: 1 1 100%;
@@ -2025,6 +2070,8 @@ body::before { display: none; }
   transform: none;
   box-shadow: none;
 }
+
+#bingocerto-screenshots .screenshot-wide { grid-column: 1 / -1; }
 
 .product-previews .screenshot-card img {
   width: 100%;

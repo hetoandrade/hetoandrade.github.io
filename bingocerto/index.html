@@ -2299,14 +2299,16 @@ window.addEventListener('pageshow', async function atualizarVersaoBingoCerto() {
       cache: 'no-store', credentials: 'omit', redirect: 'error', signal: controle.signal
     });
     if (!resposta.ok) throw new Error();
-    const { version } = await resposta.json();
+    const { version, dataPublicacao } = await resposta.json();
     if (typeof version !== 'string' || !/^\d+\.(?:[1-9]|1[0-2])\.(?:0[1-9]|[12]\d|3[01])(?:0[1-9]|[1-9]\d)$/.test(version)) {
       throw new Error();
     }
     campos.forEach(campo => {
       campo.textContent = campo.dataset.bingocertoVersao + ' · v' + version;
     });
+    atualizarDataPublicacao('bingocerto', dataPublicacao);
   } catch {
+    atualizarDataPublicacao('bingocerto', null);
     campos.forEach(campo => {
       campo.textContent = campo.dataset.bingocertoVersao === 'Online' ? 'Somente online' : 'Versão web disponível';
     });

@@ -9,6 +9,7 @@
     driver: 'driver',
     teladesk: 'teladesk',
     officecerto: 'officecerto',
+    bingocerto: 'bingocerto',
     ajustehd: 'ajustehd'
   };
   var publications = {};

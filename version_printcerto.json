@@ -1,11 +1,11 @@
 {
-  "version": "1.12.1901",
-  "dataPublicacao": "2026-12-19T12:38:27-03:00",
-  "urlPacoteAtualizacao": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.12.1901/PrintCerto_Update.zip",
-  "sha256PacoteAtualizacao": "d1b9cebd57b1db2e91ea8deadac20690707b35d083136e6251b19e4ea331c15e",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.12.1901/PrintCerto_Setup_v1.12.1901.exe",
-  "sha256Instalador": "9114389850119264b8899571e0740cf6ca2c12127dd07228e581007475c4ee03",
-  "url": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.12.1901/PrintCerto_Update.zip",
-  "sha256": "d1b9cebd57b1db2e91ea8deadac20690707b35d083136e6251b19e4ea331c15e",
-  "changelog": "Permite alternar entre históricos existentes e mantém a ferramenta selecionada ao redimensionar o recorte."
+  "version": "1.12.2101",
+  "dataPublicacao": "2026-12-21T11:00:31-03:00",
+  "urlPacoteAtualizacao": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.12.2101/PrintCerto_Update.zip",
+  "sha256PacoteAtualizacao": "5420d7fbd614e5eb9aed4846e92fa20b3357a1f31e9b95f8bb59529e651a651f",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.12.2101/PrintCerto_Setup_v1.12.2101.exe",
+  "sha256Instalador": "3259a70407f804358c8765d12c79eb32b4f679b33162fb2d14f657d6522c234a",
+  "url": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/printcerto-v1.12.2101/PrintCerto_Update.zip",
+  "sha256": "5420d7fbd614e5eb9aed4846e92fa20b3357a1f31e9b95f8bb59529e651a651f",
+  "changelog": "Se a janela de atualização falhar ao abrir, o PrintCerto inicia o atualizador externo quando a atualização já está pronta."
 }

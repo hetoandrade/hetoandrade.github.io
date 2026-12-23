@@ -1,7 +1,7 @@
 {
-  "version": "1.12.2304",
-  "dataPublicacao": "2026-12-23T17:05:23-03:00",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/teladesk-v1.12.2304/TelaDesk-Setup-1.12.2304.exe",
-  "sha256": "73C39285B6C2BB50539D035C56BAA58A4A55E75A0A7D8DE5E9FFA6E764AA7EF3",
+  "version": "1.12.2305",
+  "dataPublicacao": "2026-12-23T17:14:39-03:00",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/teladesk-v1.12.2305/TelaDesk-Setup-1.12.2305.exe",
+  "sha256": "3ECECB4287C6D42343437F3FAE27C291E9E9274D9AEF1251D074F4ED9151AD5C",
   "changelog": "Lembre a senha por computador, sempre oculta e com confirmação em Entrar. Consulte a versão instalada e a disponibilidade de atualização em cada computador. 🔒🖥️"
 }

@@ -1,6 +1,6 @@
 {
   "version": "1.12.2301",
-  "dataPublicacao": "2026-12-23T11:08:37-03:00",
+  "dataPublicacao": "2026-12-23T11:14:11-03:00",
   "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/teladesk-v1.12.2301/TelaDesk-Setup-1.12.2301.exe",
   "sha256": "8423892468181D0A89DFC4A9F091FC33F525EC42034A673B65AA79E178FEC229",
   "changelog": "Acesso com senha reúne as permissões em uma única opção. Marque para permitir acesso completo ou desmarque para permitir somente visualização."

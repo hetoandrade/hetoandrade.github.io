@@ -15,7 +15,6 @@ section.h-painel-carregamento.h-painel-entrada>.hpe-conteudo { display:block; pa
 .h-painel-carregamento .h-painel-carregamento-mensagem { margin:16px 0 0; color:var(--h-entrada-titulo,#006d58); font-size:18px; line-height:27px; font-weight:600; letter-spacing:normal; text-wrap:balance; }
 .h-painel-carregamento .h-painel-carregamento-conteudo p.h-painel-carregamento-descricao { margin:6px 0 0; color:var(--h-entrada-resumo,#63706d); font-size:14px; font-weight:400; line-height:20px; text-wrap:balance; }
 @keyframes h-carregando-onda { 0%,100% { transform:scaleY(.4); } 50% { transform:scaleY(1); } }
-@media(prefers-reduced-motion:reduce) { .h-carregando-indicador>span { animation:none; transform:scaleY(1); } }
 
 section.h-painel-carregamento-compacto.h-painel-entrada>.hpe-cabecalho { padding:17px; }
 .h-painel-carregamento-compacto .h-painel-carregamento-conteudo { padding:20px; }

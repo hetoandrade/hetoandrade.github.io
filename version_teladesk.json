@@ -1,7 +1,7 @@
 {
-  "version": "1.12.2302",
-  "dataPublicacao": "2026-12-23T11:46:08-03:00",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/teladesk-v1.12.2302/TelaDesk-Setup-1.12.2302.exe",
-  "sha256": "8C8D19AEE5C0D431FF701E647B58508EB009CDB5D53C7BE6BD62E176B47CF662",
-  "changelog": "Ao salvar um acesso com senha, o TelaDesk renova a autorização expirada e tenta salvar novamente sem perder os dados preenchidos. 🔐🐞"
+  "version": "1.12.2303",
+  "dataPublicacao": "2026-12-23T12:21:33-03:00",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/teladesk-v1.12.2303/TelaDesk-Setup-1.12.2303.exe",
+  "sha256": "D33C0104EEFC2ED3DFEC731AAD3DA749A42D743078394251923D1C4F3E643DCA",
+  "changelog": "As transferências e os downloads do TelaDesk mostram a porcentagem em posição fixa e os valores em MB com duas casas decimais."
 }

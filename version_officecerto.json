@@ -1,7 +1,7 @@
 {
-  "version": "1.12.1701",
-  "dataPublicacao": "2026-12-17T14:53:49.5343002Z",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/officecerto-v1.12.1701/OfficeCerto_Setup_v1.12.1701.exe",
-  "sha256Instalador": "2BC6FC89A2034FDF2E07BB7BD0462D676195234073A9F9D018D76A91E24FD57A",
-  "changelog": "Reabre as abas fixadas nas cinco funções e sincroniza o filtro Ao iniciar com os favoritos."
+  "version": "1.12.2301",
+  "dataPublicacao": "2026-12-23T15:47:55.5077071Z",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/officecerto-v1.12.2301/OfficeCerto_Setup_v1.12.2301.exe",
+  "sha256Instalador": "37CB216E05C5376764A2C4D078FEDE6E0A73776147803A401394BF942BE87349",
+  "changelog": "Abre o arquivo solicitado pelo Windows por último e preenche os ícones ativos de inicialização e favoritos."
 }

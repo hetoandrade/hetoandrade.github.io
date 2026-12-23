@@ -1,6 +1,6 @@
 {
   "version": "1.12.2303",
-  "dataPublicacao": "2026-12-23T12:21:33-03:00",
+  "dataPublicacao": "2026-12-23T12:49:48-03:00",
   "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/teladesk-v1.12.2303/TelaDesk-Setup-1.12.2303.exe",
   "sha256": "D33C0104EEFC2ED3DFEC731AAD3DA749A42D743078394251923D1C4F3E643DCA",
   "changelog": "As transferências e os downloads do TelaDesk mostram a porcentagem em posição fixa e os valores em MB com duas casas decimais."

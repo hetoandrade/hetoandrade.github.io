@@ -1,7 +1,7 @@
 {
-  "version": "1.12.2301",
-  "dataPublicacao": "2026-12-23T15:47:55.5077071Z",
-  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/officecerto-v1.12.2301/OfficeCerto_Setup_v1.12.2301.exe",
-  "sha256Instalador": "37CB216E05C5376764A2C4D078FEDE6E0A73776147803A401394BF942BE87349",
-  "changelog": "Abre o arquivo solicitado pelo Windows por último e preenche os ícones ativos de inicialização e favoritos."
+  "version": "1.12.2601",
+  "dataPublicacao": "2026-12-26T15:35:19.8179703Z",
+  "urlInstalador": "https://github.com/hetoandrade/hetoandrade.github.io/releases/download/officecerto-v1.12.2601/OfficeCerto_Setup_v1.12.2601.exe",
+  "sha256Instalador": "29C6D916A0C2DB70627B795D91FEE9367A04075B2DA76CA1211385B5BD8DED95",
+  "changelog": "Abra a pasta da imagem ou nota atual pelo menu da aba ou pela barra de ferramentas. A opção Abrir pasta Windows abre o Explorador de Arquivos."
 }
